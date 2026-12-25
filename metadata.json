@@ -1,0 +1,8 @@
+{
+  "name": "Calming Strategy Cards Maker",
+  "description": "Customize printable vector calming strategy, teen coping skill, mindfulness, and emotion regulation cards for kids, teens, classrooms, and therapy toolkits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
