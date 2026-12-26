@@ -1,5 +1,8 @@
 # Calming Strategy Cards Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize card decks, prompts, illustrations, grid & styles
 
 Create crisp, print-ready calming strategy cards, teen coping skill decks, mindfulness card sets, and emotion regulation therapy tools right in your browser—no design software required. **Calming Strategy Cards Maker** lets parents, teachers, school counselors, and therapists start from curated multi-age presets, customize every card's wording and vector artwork, switch between **2 × 2 Large** and **3 × 3 Pocket** card layouts, and export a 100% vector PDF formatted for US Letter or A4 cardstock.
